@@ -48,7 +48,9 @@ footer .bottom a:hover{color:var(--terra-light)}
 }
 .ba{cursor:ew-resize}
 </style>
-<link href="/favicon.ico" rel="icon" sizes="any"/><link href="/favicon.png" rel="icon" type="image/png"/><link href="/apple-touch-icon.png" rel="apple-touch-icon"/><link href="https://www.dipityfarms.com/" rel="canonical"/><meta content="website" property="og:type"/><meta content="Dipity Farms" property="og:site_name"/><meta content="Dipity Farms — Kitchen Garden Consulting &amp; Design, Greenville SC" property="og:title"/><meta content="Kitchen garden consulting, design and workshops in Greenville, SC with Sarrin Warfield. On-site consultations, custom garden plans, and hands-on seasonal workshops." property="og:description"/><meta content="https://www.dipityfarms.com/" property="og:url"/><meta content="https://www.dipityfarms.com/photos/og-cover.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/><meta content="#474C43" name="theme-color"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Dipity Farms", "description": "Kitchen garden consulting, design and workshops in Greenville, SC with Sarrin Warfield. On-site consultations, custom garden plans, and hands-on seasonal workshops.", "url": "https://www.dipityfarms.com/", "image": "https://www.dipityfarms.com/photos/og-cover.jpg", "email": "info@dipityfarms.com", "telephone": "+1-704-249-7979", "founder": {"@type": "Person", "name": "Sarrin Warfield"}, "address": {"@type": "PostalAddress", "addressLocality": "Greenville", "addressRegion": "SC", "addressCountry": "US"}, "areaServed": "Greenville, South Carolina"}</script></head>
+<link href="/favicon.ico" rel="icon" sizes="any"/><link href="/favicon.png" rel="icon" type="image/png"/><link href="/apple-touch-icon.png" rel="apple-touch-icon"/><link href="https://www.dipityfarms.com/" rel="canonical"/><meta content="website" property="og:type"/><meta content="Dipity Farms" property="og:site_name"/><meta content="Dipity Farms — Kitchen Garden Consulting &amp; Design, Greenville SC" property="og:title"/><meta content="Kitchen garden consulting, design and workshops in Greenville, SC with Sarrin Warfield. On-site consultations, custom garden plans, and hands-on seasonal workshops." property="og:description"/><meta content="https://www.dipityfarms.com/" property="og:url"/><meta content="https://www.dipityfarms.com/photos/og-cover.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/><meta content="#474C43" name="theme-color"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Dipity Farms", "description": "Kitchen garden consulting, design and workshops in Greenville, SC with Sarrin Warfield. On-site consultations, custom garden plans, and hands-on seasonal workshops.", "url": "https://www.dipityfarms.com/", "image": "https://www.dipityfarms.com/photos/og-cover.jpg", "email": "info@dipityfarms.com", "telephone": "+1-704-249-7979", "founder": {"@type": "Person", "name": "Sarrin Warfield"}, "address": {"@type": "PostalAddress", "addressLocality": "Greenville", "addressRegion": "SC", "addressCountry": "US"}, "areaServed": "Greenville, South Carolina"}</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-TLC1F7E8RL"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-TLC1F7E8RL');</script>
+</head>
 <body>
 <!-- shared SVG symbols -->
 <svg aria-hidden="true" height="0" style="position:absolute" width="0">
@@ -339,6 +341,7 @@ footer .bottom a:hover{color:var(--terra-light)}
 <div class="bottom">
 <span><a href="mailto:info@dipityfarms.com">info@dipityfarms.com</a> · <a href="tel:+17042497979">(704) 249-7979</a></span>
 <span>© <span id="yr">2026</span> Dipity Farms · Est. 2026 · Founded by Sarrin Warfield</span>
+<span>This site uses Google Analytics to count visits.</span>
 </div>
 </div>
 </footer>
@@ -481,6 +484,7 @@ footer .bottom a:hover{color:var(--terra-light)}
     if (ALWAYS_EMAIL){
       try { fetch(LEAD_WEBHOOK, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d), keepalive: true }).catch(function(){}); } catch (err) {}
       mailto(d);
+      if(window.gtag)gtag('event','generate_lead');
       say('Your email app should open with your note ready to send — just press Send. If it doesn\u2019t open, write to info@dipityfarms.com or call (704) 249-7979.');
       return;
     }
@@ -497,6 +501,7 @@ footer .bottom a:hover{color:var(--terra-light)}
       sending = false;
       if (btn){ btn.disabled = false; btn.textContent = label; }
       if (ok){
+        if(window.gtag)gtag('event','generate_lead');
         f.reset();
         say('Thank you — your note is on its way to Sarrin. She answers personally, usually within a day or two.');
       } else {
